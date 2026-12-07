@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ange Gasaro Restaurant | Authentic Rwandan & Continental Dining in Kigali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="brand">Ange <span>Gasaro</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#menu">À La Carte</a></li>
+                <li><a href="#buffet">Lunch Buffet</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reserve">Book a Table</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="openCartBtn">Order Bag (<span id="cartCount">0</span>)</button>
+                <a href="#reserve" class="btn btn-primary">Reserve</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Kigali, Rwanda • Fine Local &amp; Continental Cuisine</span>
+                <h1>Warm Rwandan Hospitality &amp; Flame-Kissed Flavors</h1>
+                <p>Experience freshly grilled Lake Kivu tilapia, traditional slow-cooked Isombe, prime highland steaks, and vibrant daily lunch buffets in the heart of Kigali.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#reserve" class="btn btn-outline" style="color:#fff;border-color:#fff;">Book a Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=85" alt="Ange Gasaro Restaurant Dining Room">
+            </div>
+            <div>
+                <span class="section-tag">Our Heritage</span>
+                <h2 style="font-size:2.3rem;margin:8px 0 16px;">Rooted in Tradition, Crafted for Today</h2>
+                <p style="color:var(--text-muted);margin-bottom:16px;">At <strong>Ange Gasaro Restaurant</strong>, every dish celebrates Rwanda’s rich agricultural bounty—from organic hilltop vegetables and sweet plantains to fresh fish caught daily from Lake Kivu.</p>
+                <p style="color:var(--text-muted);">Whether you are joining us for a quick executive lunch buffet, a family celebration, or evening brochettes with single-origin Huye coffee, our kitchen welcomes you home.</p>
+                <div class="about-stats">
+                    <div class="stat"><h3>100%</h3><p>Fresh Local Produce</p></div>
+                    <div class="stat"><h3>12:30 PM</h3><p>Daily Lunch Buffet</p></div>
+                    <div class="stat"><h3>4.9 ★</h3><p>Guest Satisfaction</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="menu" style="background:#F3ECE2;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">À La Carte</span>
+                <h2>Signature Dishes &amp; Drinks</h2>
+                <p>Select your favorites below to build a takeaway or dine-in kitchen order.</p>
+            </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Dishes</button>
+                <button class="filter-btn" data-filter="traditional">Traditional Rwandan</button>
+                <button class="filter-btn" data-filter="grills">Grilled &amp; Mains</button>
+                <button class="filter-btn" data-filter="sides">Sides &amp; Salads</button>
+                <button class="filter-btn" data-filter="drinks">Juices &amp; Coffee</button>
+            </div>
+            <div class="menu-grid" id="menuGrid"></div>
+        </div>
+    </section>
+
+    <section class="section" id="buffet">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Monday – Sunday • 12:30 PM – 4:00 PM</span>
+                <h2>Daily Kigali Lunch Buffet</h2>
+                <p>6,500 RWF per person • Includes soup, main stations, traditional staples &amp; fresh fruit.</p>
+            </div>
+            <div class="buffet-box">
+                <div class="day-tabs" id="dayTabs"></div>
+                <div class="buffet-details" id="buffetDetails"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="gallery" style="background:#F3ECE2;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Atmosphere &amp; Plates</span>
+                <h2>Inside Ange Gasaro</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=700&q=80" alt="Grilled Tilapia"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" alt="Charcoal Brochettes"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Fine Dining Table"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="Beef Steak"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Fresh Salad"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Rwandan Coffee"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="reserve">
+        <div class="container">
+            <div class="booking-grid">
+                <div>
+                    <span class="section-tag">Reservations &amp; Events</span>
+                    <h2 style="font-size:2.1rem;margin:8px 0 14px;">Reserve Your Table</h2>
+                    <p style="color:var(--text-muted);margin-bottom:20px;">Planning a business lunch, romantic dinner, or group gathering? Book your table ahead and our host team will prepare your preferred seating.</p>
+                    <p><strong>Location:</strong> KG 15 Ave, Kigali, Rwanda</p>
+                    <p><strong>Opening Hours:</strong> Mon – Sun, 7:30 AM – 10:30 PM</p>
+                    <p><strong>Phone / WhatsApp:</strong> +250 788 000 123</p>
+                </div>
+                <form id="reservationForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="guest_name">Full Name</label>
+                        <input type="text" id="guest_name" name="guest_name" required placeholder="e.g. Manzi Jackson">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+250 78...">
+                    </div>
+                    <div class="form-group">
+                        <label for="reservation_date">Date</label>
+                        <input type="date" id="reservation_date" name="reservation_date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reservation_time">Time</label>
+                        <input type="time" id="reservation_time" name="reservation_time" value="19:00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" name="guests">
+                            <option value="2">2 Guests</option>
+                            <option value="4" selected>4 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="10">10+ Group Table</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="seating_area">Seating Area</label>
+                        <select id="seating_area" name="seating_area">
+                            <option>Main Dining Room</option>
+                            <option>Garden Terrace</option>
+                            <option>Private Lounge</option>
+                        </select>
+                    </div>
+                    <div class="form-group full">
+                        <label for="special_notes">Special Requests</label>
+                        <textarea id="special_notes" name="special_notes" rows="2" placeholder="Birthday setup, dietary preferences..."></textarea>
+                    </div>
+                    <div class="form-group full">
+                        <button type="submit" class="btn btn-primary">Confirm Table Reservation</button>
+                        <div class="alert-box" id="bookingAlert"></div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Kitchen Order</h3>
+            <button class="qty-btn" id="closeCartBtn">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div style="border-top:1px solid var(--border);padding-top:16px;">
+            <div style="display:flex;justify-content:space-between;font-weight:700;font-size:1.1rem;margin-bottom:14px;">
+                <span>Total:</span>
+                <span id="cartTotal">0 RWF</span>
+            </div>
+            <form id="orderForm" style="display:flex;flex-direction:column;gap:10px;">
+                <input type="text" name="customer_name" required placeholder="Your Name">
+                <input type="tel" name="phone" required placeholder="Phone (+250...)">
+                <select name="order_type">
+                    <option value="takeaway">Takeaway Pickup</option>
+                    <option value="dine-in">Dine-In Table Order</option>
+                    <option value="delivery">Kigali Delivery</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Send Order to Kitchen</button>
+                <div class="alert-box" id="orderAlert"></div>
+            </form>
+        </div>
+    </aside>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="brand" style="color:#fff;">Ange <span>Gasaro</span></h3>
+                    <p style="margin-top:10px;color:#B8AFA6;">Authentic Rwandan flavors, wood-fired grills, and warm Kigali hospitality.</p>
+                </div>
+                <div>
+                    <h4>Visit Us</h4>
+                    <p style="margin-top:8px;">KG 15 Ave, Kigali, Rwanda<br>Open Daily: 7:30 AM – 10:30 PM</p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <p style="margin-top:8px;">Phone: +250 788 000 123<br>Email: hello@angegasaro.rw</p>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 Ange Gasaro Restaurant. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
